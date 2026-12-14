@@ -1,0 +1,32 @@
+@relation contact_lenses
+@attribute age {young, pre-presbyope, presbyope }
+@attribute pre_prescrip {myope, hypermetrope}
+@attribute tear_prod_rate {reduced, normal}
+@attribute astigmatism {yes, no }
+@attribute contact_lenses {soft, hard, none}
+
+@data
+young, myope, reduced, yes, soft
+young, myope, reduced, yes, hard
+young, myope, normal, no, none
+young, myope, normal, no, soft
+young, hypermetrope, normal, no, none
+young, hypermetrope, normal, no, soft
+young, hypermetrope, reduced, yes, hard
+young, hypermetrope, reduced, yes, none
+pre-presbyope, myope, reduced, no, hard
+pre-presbyope, myope, normal, yes, soft
+pre-presbyope, myope, reduced, yes, none
+pre-presbyope, myope, normal, no, hard
+pre-presbyope,  hypermetrope reduced, no, hard
+pre-presbyope,  hypermetrope, normal, yes, soft
+pre-presbyope,  hypermetrope, reduced, yes, none
+pre-presbyope, hypermetrope, normal, no, hard
+presbyope, myope, reduced, no, hard
+presbyope, myope, normal, yes, soft
+presbyope, myope, reduced, yes, none
+presbyope, myope, normal, no, hard
+presbyope,  hypermetrope reduced, no, hard
+presbyope,  hypermetrope, normal, yes, soft
+presbyope,  hypermetrope, reduced, yes, none
+presbyope, hypermetrope, normal, no, hard

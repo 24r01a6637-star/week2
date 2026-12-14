@@ -1,0 +1,14 @@
+@relation employee
+@attribute age(20,22,24,25,28,30,32,40)
+@attribute salary(15k,16k,17k,18k,20k,25k,30k,35k)
+@attribute performance(Avg,good,poor)
+@data
+20,17k,good
+22,16k,avg
+24,15k,poor
+25,18k,avg
+28,20k,poor
+30,25k,poor
+32,30k,good
+40,35k,avg
+%
